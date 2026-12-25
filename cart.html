@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your bag | Sugar Candle</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Assistant:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<div class="wrap" data-cart>
+  <div class="cart-layout">
+    <div>
+      <p class="eyebrow" style="padding-top:44px">Your bag</p>
+      <h1 style="font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:10px">Ready when you are</h1>
+      <div data-cart-items></div>
+    </div>
+
+    <aside class="summary" data-cart-summary>
+      <h3>Order summary</h3>
+      <div class="sum-row"><span data-count>0 items</span><span data-subtotal>$0</span></div>
+      <div class="sum-row"><span>Shipping</span><span>Free over $45 in the US</span></div>
+      <div class="sum-row"><span>Ships</span><span>From Massachusetts</span></div>
+      <div class="sum-row total"><span>Subtotal</span><span data-subtotal>$0</span></div>
+
+      <form data-order-form style="margin-top:26px" novalidate>
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="address">Shipping address</label>
+          <textarea id="address" name="address" autocomplete="street-address" required></textarea>
+        </div>
+        <div class="form-field">
+          <label for="notes">Notes for the shop</label>
+          <textarea id="notes" name="notes" placeholder="Gift note, scent questions, anything else"></textarea>
+        </div>
+        <button class="btn" type="submit" style="width:100%">Place the order</button>
+        <p class="note" style="margin-top:14px">This is a design preview, so no payment is taken and nothing is charged. The order is put together so you can see the whole flow.</p>
+      </form>
+      <div class="confirm" data-confirm hidden></div>
+    </aside>
+  </div>
+</div>
+
+<div style="height:80px"></div>
+<div id="site-footer"></div>
+<script src="app.js"></script>
+</body>
+</html>
